@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋, I'm Souvik
+### Data Analyst  
 
-<!--
-**Souvikda2103/Souvikda2103** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 I’m currently learning **Power BI, SQL, Python, Excel**  
+📫 How to reach me: **1ms20me148@gmail.com**  
+⚡ Fun fact: *Mechanical Engineer turned Data Enthusiast*  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Connect with me:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/souvik-das-42b8a126b)
+[![Gmail](https://img.shields.io/badge/Gmail-red?logo=gmail&logoColor=white)](mailto:1ms20me148@gmail.com)
+
+---
+
+### 🛠️ Languages and Tools:
+![Python](https://img.shields.io/badge/-Python-05122A?logo=python)
+![PowerBI](https://img.shields.io/badge/-PowerBI-05122A?logo=power-bi)
+![MySQL](https://img.shields.io/badge/-MySQL-05122A?logo=mysql)
+![Excel](https://img.shields.io/badge/-Excel-05122A?logo=microsoft-excel)
+![Git](https://img.shields.io/badge/-Git-05122A?logo=git)
+![VSCode](https://img.shields.io/badge/-VSCode-05122A?logo=visual-studio-code)
+
+
+---
+
+### 📊 GitHub Stats:
+![Souvik's GitHub stats](https://github-readme-stats.vercel.app/api?username=Souvikda2103&show_icons=true&theme=tokyonight)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Souvikda2103&layout=compact&theme=tokyonight)
