@@ -1,4 +1,5 @@
 # Hi there 👋, I'm Souvik
+![Profile Views](https://komarev.com/ghpvc/?username=Souvikda2103)
 ### Data Analyst  
 
 🌱 I’m currently learning **Power BI, SQL, Python, Excel**  
